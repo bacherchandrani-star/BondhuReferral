@@ -25,6 +25,7 @@ import com.google.appinventor.components.annotations.*;
 import com.google.appinventor.components.common.ComponentCategory;
 import com.google.appinventor.components.runtime.*;
 
+@Extension
 @DesignerComponent(
     version = 1,
     description = "Bondhu Bazar Referral and Commission Extension",
@@ -32,7 +33,6 @@ import com.google.appinventor.components.runtime.*;
     nonVisible = true,
     iconName = "images/extension.png"
 )
-
 @SimpleObject(external = true)
 public class BondhuReferral extends AndroidNonvisibleComponent {
 
